@@ -1,0 +1,369 @@
+{
+  "created_at": "2026-12-29T17:00:24.833233+01:00",
+  "entry_point": null,
+  "input_roots": [
+    "PROTOCOL.md",
+    "ASSUMPTIONS.md",
+    "SOURCE-CHAIN.md",
+    "SCHEMA.md",
+    "code/extract.py",
+    "DISCREPANCIES.md",
+    "METHOD.md",
+    "DATA-MANIFEST.tsv"
+  ],
+  "kind": "method-data",
+  "project_inputs": [
+    {
+      "bytes": 1437,
+      "path": "ASSUMPTIONS.md",
+      "sha256": "78aaf971bc9d428ccd48df1e66c91ef97c473d638e30261cbe4dc516c61f8c18"
+    },
+    {
+      "bytes": 5947,
+      "path": "DATA-MANIFEST.tsv",
+      "sha256": "d3dc2ae736e32905a4abd306d98429d721e03735830b6b731f7b253ad18d4128"
+    },
+    {
+      "bytes": 5452,
+      "path": "DISCREPANCIES.md",
+      "sha256": "d69b0ffc67156def35841e7f3e0ff0688b7304364b1b84a05c90b015ce29d647"
+    },
+    {
+      "bytes": 16005,
+      "path": "METHOD.md",
+      "sha256": "618bd6dddc9dd199e74fb21b63363eed4bc0944ad04b9f987c8469fff16bcece"
+    },
+    {
+      "bytes": 3063,
+      "path": "PROTOCOL.md",
+      "sha256": "4a4d5fc6a7b98dc71b0aaf3b3a989f8904c71b4a946aa00cecd8362fdf33daff"
+    },
+    {
+      "bytes": 7226,
+      "path": "SCHEMA.md",
+      "sha256": "045ea9459a383b44a5672ffb09bd33d9f2fa2a0b397c9904bf1c8097d3f3cbdb"
+    },
+    {
+      "bytes": 11813,
+      "path": "SOURCE-CHAIN.md",
+      "sha256": "4cce8be25fd19bdbc5c18108168a7a64fe5633e3b4cc2a02c139d9914bf7e570"
+    },
+    {
+      "bytes": 10971,
+      "path": "code/extract.py",
+      "sha256": "8b48b5dc8ca06eaff5d00dd638f198961c54c73bd4371846dfb037ca86498f86"
+    }
+  ],
+  "run_id": "76e59249-9cb7-4491-811a-530cba5f50bc",
+  "schema_version": 2,
+  "sealed_record": {
+    "files": [
+      {
+        "bytes": 198,
+        "path": "data/controls.tsv",
+        "retrieval_date": "2026-12-29",
+        "role": "Normalized analysis input controls",
+        "sealed_path": "files/0001-1bcf302c2d8ffff2ccc2e8f3d6f47bec05017345467b3f25f6f32c81607ed8ee",
+        "sha256": "1bcf302c2d8ffff2ccc2e8f3d6f47bec05017345467b3f25f6f32c81607ed8ee",
+        "source_url_or_id": "doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1",
+        "version": "T011 phase 2 extract.py"
+      },
+      {
+        "bytes": 130,
+        "path": "data/edges.tsv",
+        "retrieval_date": "2026-12-29",
+        "role": "Normalized analysis input edges",
+        "sealed_path": "files/0002-27ede8ac5c60ee0646b85abe2eb7a66d9653b37dc138d0d9fe4df27ee3528152",
+        "sha256": "27ede8ac5c60ee0646b85abe2eb7a66d9653b37dc138d0d9fe4df27ee3528152",
+        "source_url_or_id": "doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1",
+        "version": "T011 phase 2 extract.py"
+      },
+      {
+        "bytes": 131,
+        "path": "data/errors.tsv",
+        "retrieval_date": "2026-12-29",
+        "role": "Normalized analysis input errors",
+        "sealed_path": "files/0003-d9471a94bd9dfdb1f858bd9681d5350a1c90b7e42e553f91dc4c100cf953f55c",
+        "sha256": "d9471a94bd9dfdb1f858bd9681d5350a1c90b7e42e553f91dc4c100cf953f55c",
+        "source_url_or_id": "arXiv:1311.4750v2 Table II",
+        "version": "T011 phase 2 extract.py"
+      },
+      {
+        "bytes": 1545,
+        "path": "data/exposure.tsv",
+        "retrieval_date": "2026-12-29",
+        "role": "Normalized analysis input exposure",
+        "sealed_path": "files/0004-251cbd10a3a4d5917de6d59ecfe25aa3a1cbf9a690ea14e9f9e50be0df5d7e80",
+        "sha256": "251cbd10a3a4d5917de6d59ecfe25aa3a1cbf9a690ea14e9f9e50be0df5d7e80",
+        "source_url_or_id": "doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1",
+        "version": "T011 phase 2 extract.py"
+      },
+      {
+        "bytes": 742714,
+        "path": "data/iav.tsv",
+        "retrieval_date": "2026-12-29",
+        "role": "Normalized analysis input iav",
+        "sealed_path": "files/0005-2c66f65c0a5a34dd99e7c7ad9087355150a6fe3387ec323634020469861689a9",
+        "sha256": "2c66f65c0a5a34dd99e7c7ad9087355150a6fe3387ec323634020469861689a9",
+        "source_url_or_id": "doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1",
+        "version": "T011 phase 2 extract.py"
+      },
+      {
+        "bytes": 161,
+        "path": "data/inputs.tsv",
+        "retrieval_date": "2026-12-29",
+        "role": "Normalized analysis input inputs",
+        "sealed_path": "files/0006-825c4a319986742ceaac99e0a67783c67ff5c6b173b438427246ef29d3318963",
+        "sha256": "825c4a319986742ceaac99e0a67783c67ff5c6b173b438427246ef29d3318963",
+        "source_url_or_id": "arXiv:1311.4750v2 + arXiv:1308.0465v2 + PDG 2012 p.23",
+        "version": "T011 phase 2 extract.py"
+      },
+      {
+        "bytes": 47386,
+        "path": "data/nonlinearity.tsv",
+        "retrieval_date": "2026-12-29",
+        "role": "Normalized analysis input nonlinearity",
+        "sealed_path": "files/0007-218a650e1f5a394512f1f81f556371b8e830d0287f698991496b5a2f09ef636c",
+        "sha256": "218a650e1f5a394512f1f81f556371b8e830d0287f698991496b5a2f09ef636c",
+        "source_url_or_id": "doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1",
+        "version": "T011 phase 2 extract.py"
+      },
+      {
+        "bytes": 5120,
+        "path": "data/paths.tsv",
+        "retrieval_date": "2026-12-29",
+        "role": "Normalized analysis input paths",
+        "sealed_path": "files/0008-5fe5b8c08d6d5df8f1114e920250bd0439555d657d357b1927a3677367dacc56",
+        "sha256": "5fe5b8c08d6d5df8f1114e920250bd0439555d657d357b1927a3677367dacc56",
+        "source_url_or_id": "doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1",
+        "version": "T011 phase 2 extract.py"
+      },
+      {
+        "bytes": 3501,
+        "path": "data/rates.tsv",
+        "retrieval_date": "2026-12-29",
+        "role": "Normalized analysis input rates",
+        "sealed_path": "files/0009-8152fa42b68aaaa590f246151f03a986d9a2e85afdb19ee93cf573fb55ee16b2",
+        "sha256": "8152fa42b68aaaa590f246151f03a986d9a2e85afdb19ee93cf573fb55ee16b2",
+        "source_url_or_id": "doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1",
+        "version": "T011 phase 2 extract.py"
+      },
+      {
+        "bytes": 334,
+        "path": "data/selection.tsv",
+        "retrieval_date": "2026-12-29",
+        "role": "Normalized analysis input selection",
+        "sealed_path": "files/0010-39e707f49bf727c3b91ec09478eec899ba832bacd014ef4afdebd537f435b451",
+        "sha256": "39e707f49bf727c3b91ec09478eec899ba832bacd014ef4afdebd537f435b451",
+        "source_url_or_id": "arXiv:1311.4750v2 Table I",
+        "version": "T011 phase 2 extract.py"
+      },
+      {
+        "bytes": 614158,
+        "path": "data/spectra.tsv",
+        "retrieval_date": "2026-12-29",
+        "role": "Normalized analysis input spectra",
+        "sealed_path": "files/0011-47c4149f8ced83f027078cc2a7867d030e600b0be029e567953f41fc11a3ffb1",
+        "sha256": "47c4149f8ced83f027078cc2a7867d030e600b0be029e567953f41fc11a3ffb1",
+        "source_url_or_id": "doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1",
+        "version": "T011 phase 2 extract.py"
+      },
+      {
+        "bytes": 235380,
+        "path": "raw/1112.6353.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "Double Chooz reactor input",
+        "sealed_path": "files/0012-a3c089a69357f7a155c4b1d0c9cdbfd972d14ba6fb3b5e1f2e57234cf05013d2",
+        "sha256": "a3c089a69357f7a155c4b1d0c9cdbfd972d14ba6fb3b5e1f2e57234cf05013d2",
+        "source_url_or_id": "https://arxiv.org/pdf/1112.6353",
+        "version": "v3"
+      },
+      {
+        "bytes": 585985,
+        "path": "raw/1203.1669.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "Daya Bay reactor input",
+        "sealed_path": "files/0013-813ba0027c570955088fd760a23988e4f4e268c0b4dd74e8b0a06d8c3fbcc083",
+        "sha256": "813ba0027c570955088fd760a23988e4f4e268c0b4dd74e8b0a06d8c3fbcc083",
+        "source_url_or_id": "https://arxiv.org/pdf/1203.1669",
+        "version": "v2"
+      },
+      {
+        "bytes": 411536,
+        "path": "raw/1204.0626.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "RENO reactor input",
+        "sealed_path": "files/0014-80156df9891a34e29696669e3325656f7885aa32b100bdad8c067ff1a3090c3e",
+        "sha256": "80156df9891a34e29696669e3325656f7885aa32b100bdad8c067ff1a3090c3e",
+        "source_url_or_id": "https://arxiv.org/pdf/1204.0626",
+        "version": "v2"
+      },
+      {
+        "bytes": 854677,
+        "path": "raw/1207.6632.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "Double Chooz later exposure",
+        "sealed_path": "files/0015-a43da79d5a99fced43c1d1526ae77d5835131c7e8ce89fd42e74223986b7f825",
+        "sha256": "a43da79d5a99fced43c1d1526ae77d5835131c7e8ce89fd42e74223986b7f825",
+        "source_url_or_id": "https://arxiv.org/pdf/1207.6632",
+        "version": "v4"
+      },
+      {
+        "bytes": 3370102,
+        "path": "raw/1304.0841.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "T2K earlier appearance and trigger",
+        "sealed_path": "files/0016-2174576769f66f45cc3a39f897446ce12981cdac84ecab49bc85c577fadc7f74",
+        "sha256": "2174576769f66f45cc3a39f897446ce12981cdac84ecab49bc85c577fadc7f74",
+        "source_url_or_id": "https://arxiv.org/pdf/1304.0841",
+        "version": "v2"
+      },
+      {
+        "bytes": 256361,
+        "path": "raw/1308.0465.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "T2K disappearance input",
+        "sealed_path": "files/0017-ea844d866588c72d446723c42aef2ba104ad9172f2d9fee38bc1e6a212a69ace",
+        "sha256": "ea844d866588c72d446723c42aef2ba104ad9172f2d9fee38bc1e6a212a69ace",
+        "source_url_or_id": "https://arxiv.org/pdf/1308.0465",
+        "version": "v2"
+      },
+      {
+        "bytes": 494655,
+        "path": "raw/1310.6732.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "Earlier Daya Bay spectral comparison",
+        "sealed_path": "files/0018-434846a4a69db0a8946e7d4e249d49e2a8991244005c24f50d3f8ca66ec84889",
+        "sha256": "434846a4a69db0a8946e7d4e249d49e2a8991244005c24f50d3f8ca66ec84889",
+        "source_url_or_id": "https://arxiv.org/pdf/1310.6732",
+        "version": "v2"
+      },
+      {
+        "bytes": 245184,
+        "path": "raw/1311.4750.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "T2K appearance primary source",
+        "sealed_path": "files/0019-46bc29480be66ae0b81a36c4c6ab51f7087fec8186f67d443b2c8b0d09456233",
+        "sha256": "46bc29480be66ae0b81a36c4c6ab51f7087fec8186f67d443b2c8b0d09456233",
+        "source_url_or_id": "https://arxiv.org/pdf/1311.4750",
+        "version": "v2"
+      },
+      {
+        "bytes": 3851315,
+        "path": "raw/1502.01550.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "Same sample and nominal cut flow cross-check",
+        "sealed_path": "files/0020-360f1f4e2a639e4d72b5855dabae333d8eecb186f2cedecb0b87587e62f99498",
+        "sha256": "360f1f4e2a639e4d72b5855dabae333d8eecb186f2cedecb0b87587e62f99498",
+        "source_url_or_id": "https://arxiv.org/pdf/1502.01550",
+        "version": "v2"
+      },
+      {
+        "bytes": 5779282,
+        "path": "raw/1610.04802.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "Daya Bay trigger and earlier methods",
+        "sealed_path": "files/0021-f51702c98d5b8c29b6ff98c537f3880998cd577fb2ee9e1c93da510526c069ed",
+        "sha256": "f51702c98d5b8c29b6ff98c537f3880998cd577fb2ee9e1c93da510526c069ed",
+        "source_url_or_id": "https://arxiv.org/pdf/1610.04802",
+        "version": "v1"
+      },
+      {
+        "bytes": 285653,
+        "path": "raw/2012.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "Reactor compilation",
+        "sealed_path": "files/0022-b2ca777036b6735e1976aea03b3574bedec494566a26b3a78478e4464d427dda",
+        "sha256": "b2ca777036b6735e1976aea03b3574bedec494566a26b3a78478e4464d427dda",
+        "source_url_or_id": "https://pdg.lbl.gov/2012/listings/rpp2012-list-neutrino-mixing.pdf",
+        "version": "2012"
+      },
+      {
+        "bytes": 309537,
+        "path": "raw/2013.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "Partial update for edition check",
+        "sealed_path": "files/0023-6f5f54bfcb9c406495a96c1c6e264f22cb9c3e7c02ec32b12d33a7ab56f301c2",
+        "sha256": "6f5f54bfcb9c406495a96c1c6e264f22cb9c3e7c02ec32b12d33a7ab56f301c2",
+        "source_url_or_id": "https://pdg.lbl.gov/2013/listings/rpp2013-list-neutrino-mixing.pdf",
+        "version": "2013"
+      },
+      {
+        "bytes": 534464,
+        "path": "raw/2211.14988.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "Daya Bay final analysis and detector cross-check",
+        "sealed_path": "files/0024-131563e6c787e1b6d02798137a708a0de0a2c74c92467b2df5188a6307ba7b21",
+        "sha256": "131563e6c787e1b6d02798137a708a0de0a2c74c92467b2df5188a6307ba7b21",
+        "source_url_or_id": "https://arxiv.org/pdf/2211.14988",
+        "version": "v1"
+      },
+      {
+        "bytes": 12721,
+        "path": "raw/db.json",
+        "retrieval_date": "2026-12-29",
+        "role": "PyPI version and file digest",
+        "sealed_path": "files/0025-f63489f85aea614291c5640b9fc97db81ecff460140e4d64e832b94f46ee4864",
+        "sha256": "f63489f85aea614291c5640b9fc97db81ecff460140e4d64e832b94f46ee4864",
+        "source_url_or_id": "https://pypi.org/pypi/dayabay-data-official/json",
+        "version": "1.0.1"
+      },
+      {
+        "bytes": 5473936,
+        "path": "raw/db.whl",
+        "retrieval_date": "2026-12-29",
+        "role": "Daya Bay analysis data with README and parameters",
+        "sealed_path": "files/0026-4578d71a741041d7b729dc7cacaa0836efe852d8f407d222ff8916c190dcfadf",
+        "sha256": "4578d71a741041d7b729dc7cacaa0836efe852d8f407d222ff8916c190dcfadf",
+        "source_url_or_id": "https://files.pythonhosted.org/packages/08/ed/3737fec345f00c4ffcb2dec3f69355b8cdb4eee135a1cd76db29b5d02753/dayabay_data_official-1.0.1-py3-none-any.whl",
+        "version": "1.0.1"
+      },
+      {
+        "bytes": 19758,
+        "path": "raw/doi.json",
+        "retrieval_date": "2026-12-29",
+        "role": "DataCite release metadata and relation to paper",
+        "sealed_path": "files/0027-611d3c033fac14da08d387719b823dfda3d5049b21515102588f3d9be14bff79",
+        "sha256": "611d3c033fac14da08d387719b823dfda3d5049b21515102588f3d9be14bff79",
+        "source_url_or_id": "https://api.datacite.org/dois/10.5281/zenodo.17587229",
+        "version": "1.0.0"
+      },
+      {
+        "bytes": 32550,
+        "path": "raw/model.json",
+        "retrieval_date": "2026-12-29",
+        "role": "PyPI version and file digest",
+        "sealed_path": "files/0028-8342570e481ae32298cce363cffd51da046532b91f07796cfa559096b613cc80",
+        "sha256": "8342570e481ae32298cce363cffd51da046532b91f07796cfa559096b613cc80",
+        "source_url_or_id": "https://pypi.org/pypi/dayabay-model/json",
+        "version": "1.8.4"
+      },
+      {
+        "bytes": 57318,
+        "path": "raw/model.whl",
+        "retrieval_date": "2026-12-29",
+        "role": "Companion implementation inspected for response and background conventions only",
+        "sealed_path": "files/0029-016e7e0ba5e57fb6c9b69a79c34321c1f5f2cc189f1fade7795a68ca55bae7d5",
+        "sha256": "016e7e0ba5e57fb6c9b69a79c34321c1f5f2cc189f1fade7795a68ca55bae7d5",
+        "source_url_or_id": "https://files.pythonhosted.org/packages/69/b9/210e995c65a2feefba35664e639dca0a7bbaa0e39d4d033162c09dad7509/dayabay_model-1.8.4-py3-none-any.whl",
+        "version": "1.8.4"
+      },
+      {
+        "bytes": 244732,
+        "path": "raw/sk.pdf",
+        "retrieval_date": "2026-12-29",
+        "role": "Atmospheric precedent",
+        "sealed_path": "files/0030-180d0b8ea4660a1d3eb5ef0c0f89fe0003ff657b773be3311eff5d510d75c556",
+        "sha256": "180d0b8ea4660a1d3eb5ef0c0f89fe0003ff657b773be3311eff5d510d75c556",
+        "source_url_or_id": "https://arxiv.org/pdf/hep-ex/0404034",
+        "version": "v1"
+      }
+    ],
+    "manifest_sha256": "d3dc2ae736e32905a4abd306d98429d721e03735830b6b731f7b253ad18d4128",
+    "phase": 2,
+    "run_id": "76e59249-9cb7-4491-811a-530cba5f50bc",
+    "schema_version": 1,
+    "task": "T011"
+  },
+  "task": "T011"
+}

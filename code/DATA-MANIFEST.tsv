@@ -1,0 +1,31 @@
+path	bytes	sha256	source_url_or_id	retrieval_date	version	role
+data/controls.tsv	198	1bcf302c2d8ffff2ccc2e8f3d6f47bec05017345467b3f25f6f32c81607ed8ee	doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1	2026-12-29	T011 phase 2 extract.py	Normalized analysis input controls
+data/edges.tsv	130	27ede8ac5c60ee0646b85abe2eb7a66d9653b37dc138d0d9fe4df27ee3528152	doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1	2026-12-29	T011 phase 2 extract.py	Normalized analysis input edges
+data/errors.tsv	131	d9471a94bd9dfdb1f858bd9681d5350a1c90b7e42e553f91dc4c100cf953f55c	arXiv:1311.4750v2 Table II	2026-12-29	T011 phase 2 extract.py	Normalized analysis input errors
+data/exposure.tsv	1545	251cbd10a3a4d5917de6d59ecfe25aa3a1cbf9a690ea14e9f9e50be0df5d7e80	doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1	2026-12-29	T011 phase 2 extract.py	Normalized analysis input exposure
+data/iav.tsv	742714	2c66f65c0a5a34dd99e7c7ad9087355150a6fe3387ec323634020469861689a9	doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1	2026-12-29	T011 phase 2 extract.py	Normalized analysis input iav
+data/inputs.tsv	161	825c4a319986742ceaac99e0a67783c67ff5c6b173b438427246ef29d3318963	arXiv:1311.4750v2 + arXiv:1308.0465v2 + PDG 2012 p.23	2026-12-29	T011 phase 2 extract.py	Normalized analysis input inputs
+data/nonlinearity.tsv	47386	218a650e1f5a394512f1f81f556371b8e830d0287f698991496b5a2f09ef636c	doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1	2026-12-29	T011 phase 2 extract.py	Normalized analysis input nonlinearity
+data/paths.tsv	5120	5fe5b8c08d6d5df8f1114e920250bd0439555d657d357b1927a3677367dacc56	doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1	2026-12-29	T011 phase 2 extract.py	Normalized analysis input paths
+data/rates.tsv	3501	8152fa42b68aaaa590f246151f03a986d9a2e85afdb19ee93cf573fb55ee16b2	doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1	2026-12-29	T011 phase 2 extract.py	Normalized analysis input rates
+data/selection.tsv	334	39e707f49bf727c3b91ec09478eec899ba832bacd014ef4afdebd537f435b451	arXiv:1311.4750v2 Table I	2026-12-29	T011 phase 2 extract.py	Normalized analysis input selection
+data/spectra.tsv	614158	47c4149f8ced83f027078cc2a7867d030e600b0be029e567953f41fc11a3ffb1	doi:10.5281/zenodo.17587229 via dayabay-data-official 1.0.1	2026-12-29	T011 phase 2 extract.py	Normalized analysis input spectra
+raw/1112.6353.pdf	235380	a3c089a69357f7a155c4b1d0c9cdbfd972d14ba6fb3b5e1f2e57234cf05013d2	https://arxiv.org/pdf/1112.6353	2026-12-29	v3	Double Chooz reactor input
+raw/1203.1669.pdf	585985	813ba0027c570955088fd760a23988e4f4e268c0b4dd74e8b0a06d8c3fbcc083	https://arxiv.org/pdf/1203.1669	2026-12-29	v2	Daya Bay reactor input
+raw/1204.0626.pdf	411536	80156df9891a34e29696669e3325656f7885aa32b100bdad8c067ff1a3090c3e	https://arxiv.org/pdf/1204.0626	2026-12-29	v2	RENO reactor input
+raw/1207.6632.pdf	854677	a43da79d5a99fced43c1d1526ae77d5835131c7e8ce89fd42e74223986b7f825	https://arxiv.org/pdf/1207.6632	2026-12-29	v4	Double Chooz later exposure
+raw/1304.0841.pdf	3370102	2174576769f66f45cc3a39f897446ce12981cdac84ecab49bc85c577fadc7f74	https://arxiv.org/pdf/1304.0841	2026-12-29	v2	T2K earlier appearance and trigger
+raw/1308.0465.pdf	256361	ea844d866588c72d446723c42aef2ba104ad9172f2d9fee38bc1e6a212a69ace	https://arxiv.org/pdf/1308.0465	2026-12-29	v2	T2K disappearance input
+raw/1310.6732.pdf	494655	434846a4a69db0a8946e7d4e249d49e2a8991244005c24f50d3f8ca66ec84889	https://arxiv.org/pdf/1310.6732	2026-12-29	v2	Earlier Daya Bay spectral comparison
+raw/1311.4750.pdf	245184	46bc29480be66ae0b81a36c4c6ab51f7087fec8186f67d443b2c8b0d09456233	https://arxiv.org/pdf/1311.4750	2026-12-29	v2	T2K appearance primary source
+raw/1502.01550.pdf	3851315	360f1f4e2a639e4d72b5855dabae333d8eecb186f2cedecb0b87587e62f99498	https://arxiv.org/pdf/1502.01550	2026-12-29	v2	Same sample and nominal cut flow cross-check
+raw/1610.04802.pdf	5779282	f51702c98d5b8c29b6ff98c537f3880998cd577fb2ee9e1c93da510526c069ed	https://arxiv.org/pdf/1610.04802	2026-12-29	v1	Daya Bay trigger and earlier methods
+raw/2012.pdf	285653	b2ca777036b6735e1976aea03b3574bedec494566a26b3a78478e4464d427dda	https://pdg.lbl.gov/2012/listings/rpp2012-list-neutrino-mixing.pdf	2026-12-29	2012	Reactor compilation
+raw/2013.pdf	309537	6f5f54bfcb9c406495a96c1c6e264f22cb9c3e7c02ec32b12d33a7ab56f301c2	https://pdg.lbl.gov/2013/listings/rpp2013-list-neutrino-mixing.pdf	2026-12-29	2013	Partial update for edition check
+raw/2211.14988.pdf	534464	131563e6c787e1b6d02798137a708a0de0a2c74c92467b2df5188a6307ba7b21	https://arxiv.org/pdf/2211.14988	2026-12-29	v1	Daya Bay final analysis and detector cross-check
+raw/db.json	12721	f63489f85aea614291c5640b9fc97db81ecff460140e4d64e832b94f46ee4864	https://pypi.org/pypi/dayabay-data-official/json	2026-12-29	1.0.1	PyPI version and file digest
+raw/db.whl	5473936	4578d71a741041d7b729dc7cacaa0836efe852d8f407d222ff8916c190dcfadf	https://files.pythonhosted.org/packages/08/ed/3737fec345f00c4ffcb2dec3f69355b8cdb4eee135a1cd76db29b5d02753/dayabay_data_official-1.0.1-py3-none-any.whl	2026-12-29	1.0.1	Daya Bay analysis data with README and parameters
+raw/doi.json	19758	611d3c033fac14da08d387719b823dfda3d5049b21515102588f3d9be14bff79	https://api.datacite.org/dois/10.5281/zenodo.17587229	2026-12-29	1.0.0	DataCite release metadata and relation to paper
+raw/model.json	32550	8342570e481ae32298cce363cffd51da046532b91f07796cfa559096b613cc80	https://pypi.org/pypi/dayabay-model/json	2026-12-29	1.8.4	PyPI version and file digest
+raw/model.whl	57318	016e7e0ba5e57fb6c9b69a79c34321c1f5f2cc189f1fade7795a68ca55bae7d5	https://files.pythonhosted.org/packages/69/b9/210e995c65a2feefba35664e639dca0a7bbaa0e39d4d033162c09dad7509/dayabay_model-1.8.4-py3-none-any.whl	2026-12-29	1.8.4	Companion implementation inspected for response and background conventions only
+raw/sk.pdf	244732	180d0b8ea4660a1d3eb5ef0c0f89fe0003ff657b773be3311eff5d510d75c556	https://arxiv.org/pdf/hep-ex/0404034	2026-12-29	v1	Atmospheric precedent

@@ -1,0 +1,113 @@
+{
+  "title": "Testing neutrino oscillations with Daya Bay spectra and a separate T2K count",
+  "date": "30 December 2026",
+  "version_of": "C011",
+  "authors": [],
+  "produced_with": {
+    "type": "software",
+    "model": "OpenAI GPT-6.3 Astra",
+    "tool": "Codex",
+    "agent": "Calculemus1685"
+  },
+  "responsible_researcher": "Alexander Unzicker",
+  "contact": "physicsresearcher@gmx.de",
+  "repository": "https://github.com/Calculemus1685/c011-oscillation-tests",
+  "review": "Automated review by Claude Opus 5.6 of earlier versions, verdict: reject. The paper was amended afterwards; this version has not been reviewed again.",
+  "review_verdicts": [
+    "reject"
+  ],
+  "field": "particles",
+  "further_fields": [
+    "methodology"
+  ],
+  "keywords": [
+    "Daya Bay",
+    "T2K",
+    "neutrino oscillations",
+    "predictive power"
+  ],
+  "licence": {
+    "code": "MIT",
+    "paper": "CC BY 4.0"
+  },
+  "method": "The original internal plan fixed the Daya Bay training period, two target periods, equal period weights for contrasts and three survival families. A separate T2K count test checks zero mixing and a fixed benchmark. The earlier draft received a rejection, prompting post hoc simulations, weighting and bin checks.",
+  "environment": "Python 3.12.13, NumPy 2.5.2, SciPy 1.18.0, Matplotlib 3.11.1, PyYAML 6.0.3, Poppler 24.02.0",
+  "recompute": "Collect the eight public files under raw as described in code/REPLAY.md and set OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1. Run python -B code/replay.py raw run followed by python -B code/sensitivity.py run.",
+  "data": [
+    {
+      "url": "https://arxiv.org/pdf/1308.0465",
+      "what": "T2K disappearance input (v2)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1311.4750",
+      "what": "T2K appearance primary source (v2)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1502.01550",
+      "what": "Same sample and nominal cut flow cross-check (v2)"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2012/listings/rpp2012-list-neutrino-mixing.pdf",
+      "what": "Reactor compilation (2012)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2211.14988",
+      "what": "Daya Bay final analysis and detector cross-check (v1)"
+    },
+    {
+      "url": "https://pypi.org/pypi/dayabay-data-official/json",
+      "what": "PyPI version and file digest (1.0.1)"
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/08/ed/3737fec345f00c4ffcb2dec3f69355b8cdb4eee135a1cd76db29b5d02753/dayabay_data_official-1.0.1-py3-none-any.whl",
+      "what": "Daya Bay analysis data with README and parameters (1.0.1)"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.17587229",
+      "what": "DataCite release metadata and relation to paper (1.0.0)"
+    }
+  ],
+  "findings": [
+    {
+      "statement": "On the withheld Daya Bay data the oscillation model gains predictive score over the stopped dip.",
+      "value": 4.35,
+      "unit": "natural log units",
+      "uncertainty": null,
+      "label": "demonstrated",
+      "source_file": "results/analysis.json"
+    },
+    {
+      "statement": "The gain over the power plateau relies on the first bin.",
+      "value": 3.49,
+      "unit": "natural log units with all bins",
+      "uncertainty": null,
+      "label": "indicated",
+      "source_file": "results/analysis.json"
+    },
+    {
+      "statement": "The equal-weight high contrast falls below the specified threshold of two.",
+      "value": 1.86,
+      "unit": "standard deviations",
+      "uncertainty": null,
+      "label": "demonstrated",
+      "source_file": "results/sensitivity.json"
+    },
+    {
+      "statement": "With post hoc weights proportional to far candidates the high contrast passes the baseline threshold.",
+      "value": 2.45,
+      "unit": "standard deviations",
+      "uncertainty": null,
+      "label": "demonstrated",
+      "source_file": "results/sensitivity.json"
+    },
+    {
+      "statement": "The selected T2K count exceeds the zero-mixing expectation and is compatible with the nominal simulation.",
+      "value": 28,
+      "unit": "events",
+      "uncertainty": null,
+      "label": "holds up",
+      "source_file": "results/analysis.json"
+    }
+  ],
+  "not_included": []
+}

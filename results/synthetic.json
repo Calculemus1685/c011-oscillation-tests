@@ -1,0 +1,90 @@
+{
+  "checks": {
+    "gamma": {
+      "alternative_mean": 35,
+      "false_positive": 0.007518228271214418,
+      "null_mean": 10,
+      "power": 0.9938430750180575,
+      "sigma": 2,
+      "threshold": 21
+    },
+    "max_absolute_errors": {
+      "conditioning": 0.0,
+      "geometric": 2.7755575615628914e-17,
+      "paired_bins": 0.0,
+      "poisson": 0.0,
+      "pre_minimum": 0.0,
+      "quadrature": 0.0,
+      "shared_near": 0.0,
+      "transfer": 0.0,
+      "unit_survival": 6.661338147750941e-16
+    },
+    "monotone": true
+  },
+  "mock": {
+    "daya_scenarios": 7,
+    "hash_rejected": true,
+    "malformed_key_rejected": true,
+    "observations": 228,
+    "outputs": [
+      "results/analysis.json",
+      "results/figures/test.pdf",
+      "results/observations.tsv"
+    ],
+    "pdf_labels": true,
+    "t2k_scenarios": 4,
+    "tables": 11
+  },
+  "recovery": {
+    "M": {
+      "bias_A_m": [
+        -1.627693342786166e-05,
+        9.064685930769368e-06
+      ],
+      "prefer_M": 1.0,
+      "prefer_O": 0.0,
+      "scatter_A_m": [
+        0.0017367352670964004,
+        0.00010024301667061573
+      ]
+    },
+    "O": {
+      "bias_A_m": [
+        -0.00010248883939911005,
+        -1.217853697379978e-07
+      ],
+      "prefer_M": 0.0,
+      "prefer_O": 1.0,
+      "scatter_A_m": [
+        0.0024208323941584866,
+        3.150586666451066e-05
+      ]
+    },
+    "draws_per_truth": 1024,
+    "seed": 11032,
+    "sigma": 0.005,
+    "true_A_m": [
+      0.1,
+      0.0025
+    ],
+    "x": [
+      100.0,
+      200.0,
+      300.0,
+      400.0,
+      500.0,
+      600.0,
+      700.0,
+      800.0,
+      900.0,
+      1000.0
+    ]
+  },
+  "software": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.5.2",
+    "python": "3.12.13",
+    "scipy": "1.18.0"
+  },
+  "status": "passed"
+}
